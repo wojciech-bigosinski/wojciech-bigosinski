@@ -23,3 +23,9 @@ I built Yunmiao to practice Mandarin. If I say 卖 (*mài*, sell) when the exerc
 ### [Auto Prerequisites](https://github.com/wojciech-bigosinski/palworld-auto-prerequisites)
 
 I built a Palworld mod that schedules crafting jobs in Lua. It resolves crafting dependencies, waits for materials and retries unconfirmed jobs up to a fixed limit. The [planner tests](https://github.com/wojciech-bigosinski/palworld-auto-prerequisites/blob/main/tests/test_planner.lua) show what happens when two recipes compete for the same resources.
+
+## Writing
+
+- [The tool timed out. Did it work?](https://wbigosinski.com/writing/agent-retries) — Testing whether an agent can retry a request without creating a duplicate ticket.
+- [Where did the other 180 ms go?](https://wbigosinski.com/writing/data-performance) — Tracing a slow API request beyond the SQL query.
+- [Can a transcript hear a tone?](https://wbigosinski.com/writing/mandarin-tones) — Evaluating Mandarin pronunciation when speech recognition masks a mistake.
